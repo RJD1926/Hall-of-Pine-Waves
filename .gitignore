@@ -1,0 +1,22 @@
+# Godot 4+
+.godot/
+.import/
+*.translation
+
+# Exports / builds
+exports/windows/*.exe
+exports/windows/*.pck
+exports/android/*.apk
+exports/android/*.aab
+*.keystore
+
+# Node backend
+backend/node_modules/
+backend/.env
+backend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
